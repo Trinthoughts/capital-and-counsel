@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+<title id="title">Capital &amp; Counsel — AI and Legal Liability</title>
+<desc id="desc">An editorial illustration of legal documents, a balance scale and connected artificial intelligence nodes in a midnight-blue and muted-gold palette.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101d2c"/><stop offset="1" stop-color="#26394b"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3c98e"/><stop offset="1" stop-color="#a77c3c"/></linearGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="0.8" y2="1"><stop stop-color="#f7f3e9"/><stop offset="1" stop-color="#dcd5c7"/></linearGradient>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<g opacity=".14" stroke="#c6d2dc" stroke-width="1"><path d="M0 150H1600M0 300H1600M0 450H1600M0 600H1600M0 750H1600M200 0V900M400 0V900M600 0V900M800 0V900M1000 0V900M1200 0V900M1400 0V900"/></g>
+<path d="M0 760 C330 650 500 820 800 720 S1260 650 1600 760 V900 H0Z" fill="#0a1420" opacity=".58"/>
+<g transform="translate(920 150)">
+ <g fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M250 110V490M120 185H380M250 110L210 70H290Z"/>
+  <path d="M120 185L70 315H170Z M380 185L330 315H430Z"/>
+  <path d="M70 315Q120 365 170 315M330 315Q380 365 430 315"/>
+  <path d="M250 490H180M250 490H320M155 525H345"/>
+ </g>
+ <g fill="none" stroke="#d7b56d" stroke-width="2" opacity=".6">
+  <path d="M25 40L120 185L250 110L380 185L490 40M70 315L25 440L180 525M430 315L490 440L345 525"/>
+ </g>
+ <g fill="#e4c98d" stroke="#f1dfb5" stroke-width="2">
+  <circle cx="25" cy="40" r="9"/><circle cx="490" cy="40" r="9"/><circle cx="250" cy="110" r="9"/><circle cx="120" cy="185" r="8"/><circle cx="380" cy="185" r="8"/><circle cx="25" cy="440" r="8"/><circle cx="490" cy="440" r="8"/>
+ </g>
+</g>
+<g transform="translate(690 365) rotate(-7)">
+ <rect x="0" y="35" width="330" height="420" rx="5" fill="#0a1420" opacity=".4"/>
+ <rect x="0" y="0" width="330" height="420" rx="5" fill="url(#paper)" stroke="#c7bda9" stroke-width="2"/>
+ <rect x="42" y="48" width="110" height="8" fill="#b28b4b"/>
+ <path d="M42 92H282M42 120H270M42 148H282M42 176H258M42 224H282M42 252H270M42 280H282M42 308H235" stroke="#8a9298" stroke-width="5" opacity=".48"/>
+ <rect x="42" y="345" width="246" height="42" fill="#e2d7c2"/>
+ <path d="M58 366H170" stroke="#a17a3e" stroke-width="4"/>
+</g>
+<g transform="translate(430 180)">
+ <rect x="0" y="0" width="260" height="330" rx="4" fill="#e9e3d6" stroke="#c5bba8" stroke-width="2"/>
+ <rect x="34" y="38" width="110" height="7" fill="#b28b4b"/>
+ <path d="M34 78H226M34 106H220M34 134H226M34 162H190M34 210H226M34 238H216M34 266H226" stroke="#8b969d" stroke-width="5" opacity=".45"/>
+ <rect x="34" y="286" width="192" height="20" fill="#d6c7aa"/>
+</g>
+<g fill="none" stroke="#d5b36e" stroke-width="3" opacity=".85">
+ <path d="M405 115L520 170L670 105L820 220L955 145L1120 230L1300 135L1450 245"/>
+ <path d="M520 170L550 350L690 365L820 220L900 405L1120 230L1180 440L1300 135"/>
+</g>
+<g fill="#e1c58a" stroke="#f4e4bd" stroke-width="2">
+ <circle cx="405" cy="115" r="8"/><circle cx="520" cy="170" r="10"/><circle cx="670" cy="105" r="8"/><circle cx="820" cy="220" r="10"/><circle cx="955" cy="145" r="8"/><circle cx="1120" cy="230" r="10"/><circle cx="1300" cy="135" r="8"/><circle cx="1450" cy="245" r="8"/><circle cx="550" cy="350" r="8"/><circle cx="690" cy="365" r="8"/><circle cx="900" cy="405" r="8"/><circle cx="1180" cy="440" r="8"/>
+</g>
+<rect x="95" y="90" width="570" height="650" fill="#101d2c" opacity=".82"/>
+<text x="145" y="165" font-family="Arial,sans-serif" font-size="23" letter-spacing="6" fill="#d7b56d">CAPITAL &amp; COUNSEL</text>
+<path d="M145 198H550" stroke="#b28b4b" stroke-width="2"/>
+<text x="145" y="300" font-family="Georgia,serif" font-size="67" fill="#f6f1e7">AI &amp;</text>
+<text x="145" y="385" font-family="Georgia,serif" font-size="67" fill="#f6f1e7">LEGAL</text>
+<text x="145" y="470" font-family="Georgia,serif" font-size="67" fill="#f6f1e7">LIABILITY</text>
+<text x="145" y="535" font-family="Arial,sans-serif" font-size="21" letter-spacing="2" fill="#d7b56d">WHO BEARS THE RISK?</text>
+<path d="M145 590H550" stroke="#b28b4b" stroke-width="1.5"/>
+<text x="145" y="635" font-family="Arial,sans-serif" font-size="18" fill="#c9d1d8">LEGAL TECHNOLOGY · PROFESSIONAL</text>
+<text x="145" y="666" font-family="Arial,sans-serif" font-size="18" fill="#c9d1d8">RESPONSIBILITY · COMMERCIAL ANALYSIS</text>
+</svg>
