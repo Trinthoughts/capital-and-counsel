@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 760" role="img" aria-labelledby="t d">
+<title id="t">The Billable Hour: Is Its Time Up?</title><desc id="d">Editorial illustration of a clock face and legal document lines in the Capital and Counsel charcoal and gold palette.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#242424"/><stop offset="1" stop-color="#111"/></linearGradient><pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect width="1600" height="760" fill="url(#bg)"/><rect width="1600" height="760" fill="url(#grid)"/>
+<g transform="translate(1120 370)" fill="none" stroke="#c9a35c"><circle r="220" stroke-width="3" stroke-opacity=".9"/><circle r="190" stroke-width="1" stroke-opacity=".5"/><path d="M0-190V-170M95-165L85-148M165-95L148-85M190 0H170M165 95L148 85M95 165L85 148M0 190V170M-95 165L-85 148M-165 95L-148 85M-190 0H-170M-165-95L-148-85M-95-165L-85-148" stroke-width="4"/><path d="M0 0V-115M0 0L92 55" stroke-width="8" stroke-linecap="round"/><circle r="11" fill="#c9a35c" stroke="none"/></g>
+<g stroke="#c9a35c" stroke-opacity=".65" fill="none"><path d="M180 480H670M180 525H570M180 570H625" stroke-width="2"/><rect x="180" y="210" width="430" height="220" rx="4" stroke-width="2"/><path d="M220 260H570M220 300H535M220 340H555M220 380H460" stroke-width="4" stroke-opacity=".5"/></g>
+<text x="180" y="145" fill="#d1b16c" font-family="Arial,sans-serif" font-size="23" letter-spacing="8">CAPITAL &amp; COUNSEL · LEGAL MARKET ANALYSIS</text>
+<text x="180" y="665" fill="#f3f1eb" font-family="Georgia,serif" font-size="48">THE BILLABLE HOUR</text>
+<text x="180" y="715" fill="#b9b9b9" font-family="Arial,sans-serif" font-size="22" letter-spacing="4">IS ITS TIME UP?</text>
+</svg>
